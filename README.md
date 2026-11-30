@@ -1,6 +1,6 @@
 # 📊 Statistics 2 – Coursework & Practical Activities
 
-A collection of practical statistical activities completed as part of the **BS in Data Science and Applications at IIT Madras**.
+A collection of practical statistical activities completed as part of the **BS at IIT Madras**.
 
 This repository showcases my application of statistical concepts through Python programming, exploratory data analysis, probability simulations, statistical calculations, and probability distribution modelling.
 
